@@ -28,18 +28,18 @@ Spotify Playlist Code.
 ### **Song Data**
 
 
-| Song               | Artist         | Play Count      |
-|--------------------|----------------|-----------------|
-| Alone Again        | The Weeknd     | 164,657,602     |
-| Just The Way You Are | Bruno Mars    | 1,773,603,056   |
-| Money Trees        | Kendrick Lamar | 1,225,496,391   |
-| Ghost              | Justin Bieber  | 1,296,542,137   |
-| Mockingbird        | Eminem         | 1,382,278,752   |
-| The Real Slim Shady | Eminem        | 1,532,459,853   |
-| Blank Space        | Taylor Swift   | 1,589,818,931   |
-| Last Friday Night  | Katy Perry     | 959,433,175     |
-| Kill Bill          | SZA            | 1,439,153,910   |
-| Woman              | Doja Cat       | 1,421,862,085   |
+| 🎵 **Song**         | 🎤 **Artist**       | 🔊 **Play Count**  |
+|:-------------------:|:-------------------:|:------------------:|
+| *Alone Again*       | *The Weeknd*        | **164,657,602**   |
+| *Blank Space*       | *Taylor Swift*      | **1,589,818,931** |
+| *Ghost*             | *Justin Bieber*     | **1,296,542,137** |
+| *Just The Way You Are* | *Bruno Mars*      | **1,773,603,056** |
+| *Kill Bill*         | *SZA*               | **1,439,153,910** |
+| *Last Friday Night* | *Katy Perry*        | **959,433,175**   |
+| *Money Trees*       | *Kendrick Lamar*    | **1,225,496,391** |
+| *Mockingbird*       | *Eminem*            | **1,382,278,752** |
+| *The Real Slim Shady* | *Eminem*          | **1,532,459,853** |
+| *Woman*             | *Doja Cat*          | **1,421,862,085** |
 
 
 
