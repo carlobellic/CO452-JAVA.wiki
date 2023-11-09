@@ -1,5 +1,13 @@
 Spotify Playlist Code.
 
+### **Requirements:**
+
+1. Add a new song to the list of songs
+2. Remove a new song from the list of songs
+3. Print a list of all the songs stored
+4. Print a list of songs over a given number of plays  
+
+
 (The lack of commits within my code is due to using other programs such as replit and putting that code back into NetBeans to push to upstream.)
 
 
