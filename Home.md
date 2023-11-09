@@ -11,6 +11,8 @@ Remove Song - As the name implies, this option allows the user to remove a song 
 
 Print All Songs - When this option is selected, it will print out the full list of songs. 
 
+Exit - Exits the code, printing "Goodbye!"
+
 Print songs over a given number of plays - This option, when selected, will allow the user to filter through and find songs which are over the amount of plays they have requested (Eg, user selects songs to be over 500,000 plays, it will give a list of songs over that play count.)
 
 
