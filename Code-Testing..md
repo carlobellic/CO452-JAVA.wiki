@@ -12,7 +12,7 @@ Expected Outcome: When inputting 3, the song added would be added to the list.
 
 
 
-***
+
 
 
 
@@ -51,6 +51,22 @@ Expected Outcome: The code will automatically fail, as it should not be able to 
 ![image](https://github.com/carlobellic/CO452-JAVA/assets/145754932/563d350d-78da-47fa-876c-cdac5512ccf3)
 
 (The input "apple" is entered, which as seen, throws out an error as this menu only accepts integers from 1-5.)
+
+
+### **Testing for minimum play count.**
+
+Test purpose: To see if the user can choose a minimum play count that's not a number/integer.
+
+Expected Outcome: The code will fail, as it will only accept integers because play count is set to an integer.
+
+
+![image](https://github.com/carlobellic/CO452-JAVA/assets/145754932/e56d9663-5bba-4f9c-84bd-d84df57d12e3)
+
+
+![image](https://github.com/carlobellic/CO452-JAVA/assets/145754932/f61eea21-29ae-4e11-a745-0b686ed5911c)
+
+
+
 
 
 
