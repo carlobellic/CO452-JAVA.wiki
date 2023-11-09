@@ -1,0 +1,7 @@
+## **Evaluation**
+
+I believe that my code is made in a way that perfectly implements every feature which has been stated from the requirements. It's been created to fit exactly what the criteria wants, as well as adding an extra basic feature to the code, being able to exit the code which was not originally stated within the requirements, however felt necessary in order to make the menu better.
+
+Some of the limitations of this program, however, are that once a song has already been added to the list of songs, it is unable to be changed unless the song is removed, and the user re-adds the song again with different statistics, artist, song, etc. As well as this, when the user decides to select the exit option, they will have to run the code again in order for them to be able to select options from the dropdown menu.
+
+Some of the features which I would like to implement in the future would be to add the ability to let the user select a song, and when the song is selected, it gives them a link to the song they've selected. However, I would have to implement this as a link that never changes, as it may give an error when the link is pasted into a browser. Another feature would be to have the user be able to use a randomizer function, which essentially just picks a random song from the list, similar to the shuffle feature on Spotify that shuffles through every song and plays a random one.
