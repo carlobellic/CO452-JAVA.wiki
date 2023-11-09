@@ -1,4 +1,4 @@
-### **MusicLibraryApp.Java:**
+### **MusicLibraryApp.Java**
 
 ![image](https://github.com/carlobellic/CO452-JAVA/assets/145754932/892c48ab-1e9b-49fe-8b77-a5857be1104e)
 
@@ -15,7 +15,7 @@
 ![image](https://github.com/carlobellic/CO452-JAVA/assets/145754932/b9be4827-6597-4021-b986-da4052f883b5)
 
 
-Song.java
+### **Song.java**
 
 
 ![image](https://github.com/carlobellic/CO452-JAVA/assets/145754932/b2c151a0-36a2-4621-930a-cd738d0a2349)
