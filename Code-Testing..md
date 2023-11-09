@@ -3,7 +3,12 @@
 (The song adding and removing were both done before the introduction of new song data into the code. Anything further than that uses new song data.)
 
 
+
 ### **Adding a Song**
+
+Test Purpose: To see if a song can be added to the list.
+
+Expected Outcome: When inputting 3, the song added would be added to the list.
 
 
 
@@ -19,6 +24,10 @@
 
 ### **Removing a Song**
 
+Test Purpose: To see if a song that has been added or already exists within the song list, can removed.
+
+Expected Outcome: The song would no longer be in the list.
+
 ![image](https://github.com/carlobellic/CO452-JAVA/assets/145754932/0381eeda-b072-4acd-a483-e02051484d60)
 
 ![image](https://github.com/carlobellic/CO452-JAVA/assets/145754932/7180c61d-80d0-460a-acf7-0acdd1e51403)
@@ -30,7 +39,11 @@
 
 
 
-### **Testing invalid inputs.**
+### **Testing invalid inputs for selection.**
+
+Test Purpose: To test if anything other than an integer can be entered.
+
+Expected Outcome: The code will automatically fail, as it should not be able to accept anything that is not an integer.
 
 ![image](https://github.com/carlobellic/CO452-JAVA/assets/145754932/8e3fcf8e-670d-42bd-8f69-c015e43a47d3)
 
