@@ -23,3 +23,9 @@ Spotify Playlist Code.
 Song Data created for the Song Class.
 
 ![image](https://github.com/carlobellic/CO452-JAVA/assets/145754932/4a823876-5031-40f9-ad7f-eccf584a6967)
+
+
+**### Class Diagram**
+
+![image](https://github.com/carlobellic/CO452-JAVA/assets/145754932/0bdf65f8-cbe6-46de-b5e4-924be96ff3cc)
+
