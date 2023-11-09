@@ -1,3 +1,6 @@
+(The song adding and removing were both done before the introduction of new song data into the code. Anything further than that uses new song data.)
+
+
 ### **Adding a Song**
 
 
