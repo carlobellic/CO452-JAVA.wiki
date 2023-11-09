@@ -3,7 +3,7 @@ Spotify Playlist Code.
 (The lack of commits within my code is due to using other programs such as replit and putting that code back into NetBeans to push to upstream.)
 
 
-### **Functions-**
+### **Functions**
 
 **Add Song** - The function of this input, is that when the user selects this option, they will be able to add a song, the play count for the song, as well as the songs artists. This is done by printing outputs that allow for the user to enter this data, and then with the use of objects, this adds the song to the library.
 
