@@ -2,6 +2,8 @@
 ***
 (The song adding and removing were both done before the introduction of new song data into the code. Anything further than that uses new song data.)
 
+**### Test Table**
+
 | Test Case                                    | Test Purpose                                               | Expected Outcome                                          |
 | -------------------------------------------- | ----------------------------------------------------------| --------------------------------------------------------- |
 | Adding a Song                                | To see if a song can be added to the list                   | When inputting 3, the song added would be added to the list |
