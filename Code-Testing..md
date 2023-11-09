@@ -1,7 +1,14 @@
+
+***
 (The song adding and removing were both done before the introduction of new song data into the code. Anything further than that uses new song data.)
 
 
 ### **Adding a Song**
+
+
+
+***
+
 
 
 
@@ -18,6 +25,10 @@
  
 **(The Song "Joe10" has been removed from the list of available songs.)**
 
+***
+***
+
+
 
 ### **Testing invalid inputs.**
 
@@ -27,6 +38,11 @@
 ![image](https://github.com/carlobellic/CO452-JAVA/assets/145754932/563d350d-78da-47fa-876c-cdac5512ccf3)
 
 (The input "apple" is entered, which as seen, throws out an error as this menu only accepts integers from 1-5.)
+
+
+
+
+
 
 
 
