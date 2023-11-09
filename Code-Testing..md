@@ -66,6 +66,22 @@ Expected Outcome: The code will fail, as it will only accept integers because pl
 ![image](https://github.com/carlobellic/CO452-JAVA/assets/145754932/f61eea21-29ae-4e11-a745-0b686ed5911c)
 
 
+### **Testing for minimum play count 2.**
+
+Test purpose: To see if songs with a mininum play count print out.
+
+Expected Outcome: A list of songs with the minimum requested input amount, will print out as a list. 
+
+
+![image](https://github.com/carlobellic/CO452-JAVA/assets/145754932/570dde26-52ea-4c8c-ab2c-7f863fde32dd)
+
+
+![image](https://github.com/carlobellic/CO452-JAVA/assets/145754932/f2783500-18b3-4453-9e1a-96cdb3925ac3)
+
+
+
+
+
 
 
 
