@@ -28,9 +28,19 @@ Spotify Playlist Code.
 ### **Song Data**
 
 
-Song Data created for the Song Class.
+| Song               | Artist         | Play Count      |
+|--------------------|----------------|-----------------|
+| Alone Again        | The Weeknd     | 164,657,602     |
+| Just The Way You Are | Bruno Mars    | 1,773,603,056   |
+| Money Trees        | Kendrick Lamar | 1,225,496,391   |
+| Ghost              | Justin Bieber  | 1,296,542,137   |
+| Mockingbird        | Eminem         | 1,382,278,752   |
+| The Real Slim Shady | Eminem        | 1,532,459,853   |
+| Blank Space        | Taylor Swift   | 1,589,818,931   |
+| Last Friday Night  | Katy Perry     | 959,433,175     |
+| Kill Bill          | SZA            | 1,439,153,910   |
+| Woman              | Doja Cat       | 1,421,862,085   |
 
-![image](https://github.com/carlobellic/CO452-JAVA/assets/145754932/4a823876-5031-40f9-ad7f-eccf584a6967)
 
 
 ### **Design Class Diagram**
