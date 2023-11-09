@@ -17,7 +17,7 @@ Spotify Playlist Code.
 
 
 
-### **SONG DATA.**
+### **Song Data**
 
 
 Song Data created for the Song Class.
