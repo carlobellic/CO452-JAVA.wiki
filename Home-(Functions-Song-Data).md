@@ -16,3 +16,13 @@ Exit - Exits the code, printing "Goodbye!"
 Print songs over a given number of plays - This option, when selected, will allow the user to filter through and find songs which are over the amount of plays they have requested (Eg, user selects songs to be over 500,000 plays, it will give a list of songs over that play count.)
 
 
+Song Data created for the Song Class.
+
+![image](https://github.com/carlobellic/CO452-JAVA/assets/145754932/4a823876-5031-40f9-ad7f-eccf584a6967)
+
+
+
+
+
+
+
