@@ -2,6 +2,14 @@
 ***
 (The song adding and removing were both done before the introduction of new song data into the code. Anything further than that uses new song data.)
 
+| Test Case                                    | Test Purpose                                               | Expected Outcome                                          |
+| -------------------------------------------- | ----------------------------------------------------------| --------------------------------------------------------- |
+| Adding a Song                                | To see if a song can be added to the list                   | When inputting 3, the song added would be added to the list |
+| Removing a Song                              | To see if a song that has been added or already exists within the song list, can be removed | The song would no longer be in the list |
+| Testing invalid inputs for selection         | To test if anything other than an integer can be entered   | The code will automatically fail, as it should not accept anything that is not an integer |
+| Testing for minimum play count                | To see if the user can choose a minimum play count that's not a number/integer | The code will fail, as it will only accept integers for play count |
+| Testing for minimum play count 2              | To see if songs with a minimum play count print out        | A list of songs with the minimum requested input amount will print out as a list |
+
 
 
 ### **Adding a Song**
