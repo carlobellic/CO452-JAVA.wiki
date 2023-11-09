@@ -1,4 +1,4 @@
-**Adding a Song:**
+### **Adding a Song:**
 
 
 
@@ -7,7 +7,7 @@
 ![image](https://github.com/carlobellic/CO452-JAVA/assets/145754932/6b7eacd3-0664-4a0f-8b8d-adc123c54578)
 
 
-**Removing a Song:**
+### **Removing a Song:**
 
 ![image](https://github.com/carlobellic/CO452-JAVA/assets/145754932/0381eeda-b072-4acd-a483-e02051484d60)
 
